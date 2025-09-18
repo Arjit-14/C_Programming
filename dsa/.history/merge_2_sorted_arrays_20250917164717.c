@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr1[6] = {55,67,87};
+    int arr2[3] = {44,97,22};
+
+    for(int i=3; i<6; i++)
+    {
+
+    }
+}

@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr[6] = {3,2,1,6,7,8};
+    int i, j, temp;
+
+    //Bubble Sort  - O(n^2)
+    // for(i=0; i<6; i++)
+    // {
+    //     for(j=0; j<6-1-i; j++)
+    //     {
+    //         if(arr[j] > arr[j+1])
+    //         {
+    //             temp = arr[j];
+    //             arr[j] = arr[j+1];
+    //             arr[j+1] = temp;
+    //         }
+    //     }
+    // }
+
+    //selection sort
+    for(i=0; ;)
+    {
+        for(j=;;)
+        {
+
+        }
+    }
+
+    for(int i=0; i<6; i++)
+    {
+        printf("%d ",arr[i]);
+    }
+}

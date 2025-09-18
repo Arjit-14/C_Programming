@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr[6] = {3,2,1,6,7,8};
+    int i, j, temp;
+
+    for(i=0; i<6; i++)
+    {
+        for(j=0; j<6; j++)
+        {
+            if()
+        }
+    }
+}

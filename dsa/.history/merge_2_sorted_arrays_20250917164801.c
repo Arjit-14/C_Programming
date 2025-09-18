@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr1[6] = {55,67,87};
+    int arr2[3] = {44,97,22};
+    int j=0;
+
+    for(int i=3; i<6; i++)
+    {
+        arr1[i] = arr2[j++];
+    }
+
+    for(int i=0; )
+}

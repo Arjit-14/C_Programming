@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr1[6] = {2,4,1,7,5,6};
+    int arr2[6];
+
+    int k=2;
+
+    for(int i=0; i<6; i++)
+    {
+        if((k+i) > 5)
+        {
+            arr2[(k+i)-6] = arr1[i];
+        }
+        else
+        {
+            arr2[k+i] = arr1[i];
+        }
+    }
+
+    for(int i=0; i<6; i++)
+    {
+        printf("%d ",arr[i])
+    }
+
+
+}

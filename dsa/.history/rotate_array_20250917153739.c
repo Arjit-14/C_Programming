@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+int main()
+{
+    //Method 1 - Time Complexity - O(n). Space Complexity - O(n)
+    // int arr1[6] = {2,4,1,7,5,6};
+    // int arr2[6];
+    // int k;
+
+    // printf("Enter number of places to be rotated\n");
+    // scanf("%d",&k);
+
+    // for(int i=0; i<6; i++)
+    // {
+    //     if((k+i) > 5)
+    //     {
+    //         // arr2[(k+i)-6] = arr1[i];
+    //         arr2[(k+i)%6] = arr1[i];
+    //     }
+    //     else
+    //     {
+    //         arr2[k+i] = arr1[i];
+    //     }
+    // }
+
+    // for(int i=0; i<6; i++)
+    // {
+    //     printf("%d ",arr2[i]);
+    // }
+
+    //Method 2 - Time Complexity - O(n). Space Complerxity - O(1)
+
+    int arr[6];
+    for()
+
+
+}
