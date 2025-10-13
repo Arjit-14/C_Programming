@@ -1,0 +1,43 @@
+#include <stdio.h>
+
+int isFull(int rear)
+{
+    if(rear == n-1)
+    return 1;
+    else
+    return 0;
+}
+
+void enqueue(int arr, int rear)
+{
+    int val; 
+    int full = isFull(rear);
+
+    if(full == 1)
+    {
+        printf("Overflow\n");
+        return;
+    }
+    
+    ++rear;
+
+    if(rear == 0)
+    front = 0;
+
+    printf("Enter value to be inserted\n");
+    scanf("%d",&val);
+
+    arr[rear] = val;
+}
+
+int main()
+{
+
+    int arr[5];
+    int front = -1;
+    int rear = -1;
+
+    enqueue(arr, rear);
+
+    isEmpty(int front)
+}

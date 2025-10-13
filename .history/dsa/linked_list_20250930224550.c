@@ -1,0 +1,83 @@
+//linked list
+//dynamic mem allocation
+//no contiguous memory allocated - accessing of each element - O(n) as not indexed bcoz not contiguous
+
+// for singly linked list                                             //for arrays
+//insertion at beginning - O(1)                                           O(n)
+//insertion at end - O(1) (use tail pointer)                              O(1)
+//deletion at beginning - O(1)                                            O(n)
+//deletion at end - O(n)                                                  O(1)
+//accessing of each element - O(n)                                        O(1)
+
+#include <stdio.h>
+#include <stdlib.h>
+
+struct node
+{
+    int val;
+    struct node *next;
+};
+
+int main()
+{
+    int n, num;
+
+    printf("Enter the number of elements of linked list\n");
+    scanf("%d",&n);
+
+    struct node *head = NULL;
+    struct node *prev, *nd;
+
+    //insertion 
+
+    for(int i=0; i<n; i++)
+    {
+
+        nd = (struct node*)malloc(sizeof(struct node));
+
+        if(nd == NULL)
+        {
+            printf("Memory allocation failed");
+            return 0;
+        }
+
+        if(head == NULL)
+        {
+            head = nd;
+        }
+        else
+        {
+            prev->next = nd;
+        }
+
+        printf("Enter any number");
+        scanf("%d",&num);
+        nd->val = num;
+
+        nd->next = NULL;
+
+        prev = nd;
+
+    }
+
+    //display
+
+    struct node *ptr = head;
+
+    while(ptr!=NULL)
+    {
+        printf("%d \n",ptr->val);
+        printf("%p \n",ptr->next);
+
+        ptr = ptr->next;
+    }
+
+
+    //free the list
+    struct node *temp;
+    while(temp != NULL)
+    {
+
+    }
+    free(nd);
+}

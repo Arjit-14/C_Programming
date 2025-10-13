@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+void push(int arr[], int rear, int n)
+{
+    int num; 
+
+    if(rear == n-1)
+    {
+        printf("Overflow\n");
+        return ;
+    }
+
+    printf("Enter any number\n");
+    scanf("%d",&num);
+
+    ++rear;
+    arr[rear] = num;
+}
+
+void pop(int arr[], int front)
+{
+    if(front == -1)
+}
+
+int main()
+{
+    int arr[6];
+    int front = 0;
+    int rear = -1;
+
+    push(arr, rear, 6);
+
+    pop(arr, front);
+
+}

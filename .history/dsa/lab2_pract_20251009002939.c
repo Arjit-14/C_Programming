@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int isFull(int rear)
+{
+    if(rear == n-1)
+    return 1;
+    else
+    return 0;
+}
+
+void enqueue(int arr)
+
+int main()
+{
+
+    int arr[5];
+    int front = -1;
+    int rear = -1;
+
+    isFull(rear); 
+}

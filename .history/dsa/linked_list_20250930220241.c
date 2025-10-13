@@ -1,0 +1,44 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+struct node
+{
+    int val;
+    struct node *next;
+};
+
+int main()
+{
+    int n;
+    printf("Enter the number of elements of linked list\n");
+    scanf("%d",&n);
+
+    struct node *head = NULL;
+
+    for(int i=0; i<n; i++)
+    {
+
+        struct node *nd = (struct node*)malloc(sizeof(struct node));
+
+        if(nd == NULL)
+        {
+            printf("Memory not allocated");
+            return 0;
+        }
+
+        if(head == NULL)
+        {
+
+        }
+
+        nd->val = 9;
+        nd->next = NULL;
+
+        printf("%d ", nd->val);
+        printf("%d ", nd->next);
+
+    }
+
+
+    free(nd);
+}

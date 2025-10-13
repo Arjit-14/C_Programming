@@ -1,0 +1,63 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int push(int arr, int n, int top)
+{
+    int num;
+
+    printf("Enter number to be pushed: ");
+    scanf("%d",&num);
+
+    
+    ++top; 
+    arr[top] = num; 
+}
+
+int pop(int arr, int n)
+{
+    //n == top
+    printf("Popped Element %d",arr[n]);
+    --n;
+}
+
+void display(int arr, int n)
+{
+    //n == top
+
+    for(i=0; i<n; i++)
+    {
+        printf("%d ",arr[i]);
+    }
+}
+
+int main()
+{
+    int n, i;
+
+    printf("Enter number of elements in array\n");
+    scanf("%d",&n);
+
+    // int arr[n];  //VLA(Variable Length Array) -> dynamic memory allocation -> stored in stack. (less stable)
+
+    int *arr = (int *)malloc(n * sizeof(int));  //malloc - dynamic mem allocation - in heap. 
+
+    if(arr ==  NULL)
+    {
+        printf("Memory allocation failed");
+        return 0;
+    }
+
+    // arr == &arr[0]. str == &str[0]
+
+    // for(i=0; i<n; i++)
+    // {
+    //     printf("Enter any number\n");
+    //     scanf("%d",&arr[i]);
+    // }
+
+    // for(i=0; i<n; i++)
+    // {
+    //     printf("%d ",arr[i]);
+    // }
+
+}

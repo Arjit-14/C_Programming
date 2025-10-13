@@ -1,0 +1,96 @@
+#include <stdio.h>
+
+void push(int arr[], int *rear, int n, int *front)
+{
+    int num; 
+
+    if(rear == n-1)
+    {
+        printf("Overflow\n");
+        return ;
+    }
+
+    printf("Enter any number\n");
+    scanf("%d",&num);
+
+    ++rear;
+
+    if(rear == 0)
+    {
+        ++front;
+    }
+
+    arr[rear] = num;
+}
+
+void pop(int arr[], int *front)
+{
+    if(front == -1 || front > rear)
+    {
+        printf("Queue Empty\n");
+        return;
+    }
+
+    printf("Popped Element is %d\n",arr[front]);
+    ++front;
+}
+
+void peek(int arr[], int front)
+{
+    printf("Topmost element is %d\n",arr[front]);
+}
+
+void display(int arr[], int *front, int *rear)
+{
+    if(front > rear || front == -1)
+    {
+        printf("Underflow\n");
+        return;
+    }
+
+    for(int i=front; i<=rear; i++)
+    {
+        printf("%d ",arr[i]);
+    }
+    printf("\n");
+}
+
+int main()
+{
+    int arr[6];
+    int front = -1;
+    int rear = -1;
+
+    do
+    {
+        switch(ch)
+        {
+            case 1:
+            push(arr, &rear, 6, &front);
+            break;
+
+            case 2:
+            pop(arr, &front);
+            break;
+
+            case 3:
+            break;
+
+            case 4:
+            break;
+
+            case 5:
+            break;
+
+            default:
+            printf("Invalid Input\n");
+        }
+
+
+        peek(arr, &front);
+
+        display(arr, &front, &rear); 
+    }
+
+
+}

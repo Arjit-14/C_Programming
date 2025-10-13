@@ -19,7 +19,7 @@ int main()
     // }
 
 
-    // Method 2. Time Complexity - O(n). Space Complexity - O(1) 
+    // Method 2A. Time Complexity - O(n). Space Complexity - O(1) - for loop
 
     //for odd number of elements
     // int arr[5] = {1,4,7,3,2};
@@ -55,24 +55,25 @@ int main()
     //     printf("%d ",arr[i]);
     // }
 
-    // 2 pointer approach - space complexity - O(1) time complexity - o(n)
+    //Method 2B
+    // 2 pointer approach - space complexity - O(1) time complexity - O(n) - while loop
 
-    int arr[6]  = {2,1,4,5,3,1};
-    int i=0, j=5;
-    int temp;
+    // int arr[6]  = {2,1,4,5,3,1};
+    // int i=0, j=5;
+    // int temp;
 
-    while(i < j)
-    {
-        temp  = arr[i];
-        arr[i] = arr[j];
-        arr[j] = temp;
-        i++;
-        j--;
-    }
+    // while(i < j)
+    // {
+    //     temp  = arr[i];
+    //     arr[i] = arr[j];
+    //     arr[j] = temp;
+    //     i++;
+    //     j--;
+    // }
 
-    for(i=0; i<6; i++)
-    {
-        printf("%d ",arr[i]);
-    }
+    // for(i=0; i<6; i++)
+    // {
+    //     printf("%d ",arr[i]);
+    // }
 
 }

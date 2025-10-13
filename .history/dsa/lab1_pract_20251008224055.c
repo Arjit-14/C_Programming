@@ -1,0 +1,67 @@
+#include <stdio.h>
+
+int push(int arr[], int top, int n)
+{
+    int val;
+
+    if(top == n-1)
+    {
+        printf("Overflow\n");
+        return top;
+    }
+
+    printf("Enter value to be inserted\n");
+    scanf("%d"&val);
+
+    ++top;
+    arr[top] = val;
+
+    return top;
+}
+
+int pop(int arr[], int top)
+{
+    if(top == -1)
+    {
+        printf("Underflow\n");
+        return top;
+    }
+
+    printf("Popped Element is: %d\n",arr[top]);
+    --top;
+
+    return top;
+}
+
+void peek(int arr[], int top)
+{
+    if(top == -1)
+    printf("Stack is empty\n");
+    else
+    printf("Topmost Element is %d\n",arr[top]);
+}
+
+vid display(int arr[], int top)
+{
+    for(int i=top; i>=0; i--)
+    {
+        printf("%d ",arr[i]);
+    }
+    
+}
+
+
+int main()
+{
+    int arr[5];
+    int n=5;
+    int top = -1;
+
+    top = push(arr, top, n);
+
+    top = pop(arr, top);
+
+    peek(arr, top);
+
+    display(arr, top);
+}

@@ -1,0 +1,36 @@
+#include <stdio.h>
+
+int push(int arr[], int top, int n)
+{
+    int val;
+
+    if(top == n-1)
+    {
+        printf("Overflow\n");
+        return top;
+    }
+
+    printf("Enter value to be inserted\n");
+    scanf("%d"&val);
+
+    ++top;
+    arr[top] = val;
+
+    return top;
+}
+
+void pop(int arr[], int top)
+{
+    if(top == )
+}
+
+int main()
+{
+    int arr[5];
+    int n=5;
+    int top = -1;
+
+    top = push(arr, top, n);
+
+    pop(arr, top);
+}

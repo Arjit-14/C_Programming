@@ -1,0 +1,118 @@
+#include <stdio.h>
+
+int isFull(int rear)
+{
+    if(rear == n-1)
+    return 1;
+    else
+    return 0;
+}
+
+void enqueue(int arr, int *rear, int *front)
+{
+    int val; 
+
+    int full = isFull(*rear);
+
+    if(full == 1)
+    {
+        printf("Overflow\n");
+        return;
+    }
+    
+    *rear = *rear + 1;
+
+    if(*rear == 0)
+    *front = 0;
+
+    printf("Enter value to be inserted\n");
+    scanf("%d",&val);
+
+    arr[*rear] = val;
+}
+
+int isEmpty(int front, int rear)
+{
+    if(front == -1 || front > rear)
+    return 1;
+    else 
+    return 0;
+}
+
+void dequeue(int arr[], int *front, int *rear)
+{
+    if(isEmpty(*front, *rear) == 1)
+    {
+        printf("Underflow\n");
+        return;
+    }
+
+    printf("Deleted element is %d\n",arr[*front]);
+
+    *front = *front + 1;
+}
+
+void peek(int arr[], int *front, int *rear)
+{
+    if(isEmpty(*front, *rear) == 1)
+    {
+        printf("Queue Empty\n");
+        return;
+    }
+
+    printf("The top(front) element is %d\n",arr[*front]);
+}
+
+void display(int arr[], int front, int rear)
+{
+    if(isEmpty(front, rear) == 1)
+    {
+        printf("Queue Empty\n");
+        return;
+    }
+
+    for(int i=front; i<=rear; i++)
+    {
+        printf("%d ",arr[i]);
+    }
+    printf("\n");
+}
+
+int main()
+{
+
+    int arr[5];
+    int front = -1;
+    int rear = -1;
+
+    switch(ch)
+    {
+        case 1:
+
+        break;
+
+        case 2:
+
+        break;
+
+        case 3:
+
+        break;
+
+        case 4:
+
+        break;
+
+        default:
+        printf("Invalid Input\n");
+    }
+
+    enqueue(arr, &rear, &front);
+
+    dequeue(arr, &front, &rear);
+
+    peek(arr, *front, *rear);
+
+    display(arr, front, rear);
+
+}

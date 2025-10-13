@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main()
+{
+    int n, i;
+
+    printf("Enter number of elements in array");
+    scanf("%d",&n);
+
+    int arr = new int[n];
+
+    for(i=0; i<n; i++)
+    {
+        printf("%d ",arr[i]);
+    }
+}

@@ -1,0 +1,127 @@
+#include <stdio.h>
+
+int push(int arr[], int top, int n)   //O(1) - tc, sc
+{
+    int val;
+
+    if(top == n-1)
+    {
+        printf("Overflow\n");
+        return top;
+    }
+
+    printf("Enter value to be inserted\n");
+    scanf("%d",&val);
+
+    ++top;
+    arr[top] = val;
+
+    printf("The Push operation Time complexity in Stack is O(1)\n");
+    printf("The Push operation Space complexity in Stack is O(1)\n");
+
+    return top;
+}
+
+int pop(int arr[], int top)   //O(1) - tc, sc
+{
+    if(top == -1)
+    {
+        printf("Underflow\n");
+        return top;
+    }
+
+    printf("Popped Element is: %d\n",arr[top]);
+    --top;
+
+    printf("The Pop operation Time complexity in Stack is O(1)\n");
+    printf("The Pop operation Space complexity in Stack is O(1)\n");
+
+    return top;
+}
+
+void peek(int arr[], int top)   //O(1) - tc, sc
+{
+    if(top == -1)
+    printf("Stack is empty\n");
+    else
+    {
+        printf("Topmost Element is %d\n",arr[top]);
+        printf("The Peek operation Time complexity in Stack is O(1)\n");
+        printf("The Peek operation Space complexity in Stack is O(1)\n");
+
+    }
+}
+
+void display(int arr[], int top)   //O(n) - tc, O(1) - sc
+{
+    if(top == -1)
+    {
+        printf("Stack Empty\n");
+        return;
+    }
+
+    printf("Stack elements stored in LIFO manner are:\n");
+
+    for(int i=top; i>=0; i--)
+    {
+        printf("%d ",arr[i]);
+    }
+    printf("\n");
+
+    printf("The Display operation Time complexity in Stack is O(n)\n");
+    printf("The Display operation Space complexity in Stack is O(1)\n");
+
+}
+
+// int getMin(int arr[], int top)
+// {
+
+// }
+
+
+int main()
+{
+    int arr[5];
+    int n=5;
+    int top = -1;
+    
+    int ch;
+
+   do
+   {
+
+    printf("Enter your choice\n1. Push elements in stack\n2. Pop elements in stack\n3. Peek elements in stack\n4. Display elements of Stack\n5. Exit\n");
+    scanf("%d",&ch);
+
+    switch(ch)
+    {
+        case 1:
+        top = push(arr, top, n);
+        break;
+
+        case 2:
+        top = pop(arr, top);
+
+        break;
+
+        case 3:
+        peek(arr, top);
+
+        break;
+
+        case 4:
+        display(arr, top);
+
+        break;
+
+        case 5:
+        printf("Exiting...\n");
+        break;
+
+        default:
+        printf("Invalid Choice! Choose Again\n");
+    }
+
+   }while(ch!=5);
+
+}
